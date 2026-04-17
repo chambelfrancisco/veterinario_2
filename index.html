@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VitaPet Clínica Veterinária — Cuidado de Alto Padrão</title>
+  <meta name="description" content="Clínica Veterinária VitaPet. Atendimento especializado 24h, exames no local, cirurgia e muito mais. O melhor para o seu animal de estimação." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================
+       NAVBAR
+  ============================== -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.35 3C6.5 3 5 4.5 5 6.35c0 1.85 1.5 3.35 3.35 3.35S11.7 8.2 11.7 6.35C11.7 4.5 10.2 3 8.35 3zm7.3 0c-1.85 0-3.35 1.5-3.35 3.35 0 1.85 1.5 3.35 3.35 3.35S19 8.2 19 6.35C19 4.5 17.5 3 15.65 3zM4.5 10.5C2.57 10.5 1 12.07 1 14s1.57 3.5 3.5 3.5S8 15.93 8 14s-1.57-3.5-3.5-3.5zm15 0c-1.93 0-3.5 1.57-3.5 3.5s1.57 3.5 3.5 3.5S23 15.93 23 14s-1.57-3.5-3.5-3.5zm-7.5 1c-3.31 0-6 2.69-6 6 0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2 0-3.31-2.69-6-6-6z"/>
+          </svg>
+        </div>
+        <span class="nav-logo-text">Vita<span>Pet</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#footer">Contacto</a></li>
+      </ul>
+
+      <a href="#agendar" class="btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;stroke:white">
+          <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+        Agendar Consulta
+      </a>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =============================
+       HERO
+  ============================== -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-bg-img"></div>
+    <div class="hero-bg-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>
+          Excelência em Medicina Veterinária
+        </div>
+
+        <h1 class="hero-title">
+          O Cuidado que o seu<br>animal merece,<br>
+          com <span class="highlight">carinho</span> e confiança.
+        </h1>
+
+        <p class="hero-sub">
+          Uma equipa de especialistas dedicada ao bem-estar do seu companheiro — com tecnologia de ponta, atenção personalizada e amor em cada consulta.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#agendar" class="btn-hero">
+            <svg viewBox="0 0 24 24" fill="white"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6" stroke="white" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke="white" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke="white" stroke-width="2"/></svg>
+            Agendar Consulta
+          </a>
+          <a href="#servicos" class="btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2" style="width:18px;height:18px">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/>
+            </svg>
+            Conhecer os Serviços
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <span class="hero-stat-num">24h</span>
+            <span class="hero-stat-lbl">Atendimento Contínuo</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">+15</span>
+            <span class="hero-stat-lbl">Anos de Experiência</span>
+          </div>
+          <div>
+            <span class="hero-stat-num">+4.200</span>
+            <span class="hero-stat-lbl">Animais Tratados</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       DIFERENCIAIS
+  ============================== -->
+  <section id="diferenciais">
+    <div class="container">
+      <div class="diferenciais-grid">
+
+        <div class="diferencial-card fade-up">
+          <div class="diferencial-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="10" stroke="#C1612F" stroke-width="2"/>
+              <polyline points="12 6 12 12 16 14" stroke="#C1612F" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <p class="diferencial-title">Atendimento 24h</p>
+            <p class="diferencial-text">Disponíveis a qualquer hora do dia ou da noite para emergências e consultas urgentes.</p>
+          </div>
+        </div>
+
+        <div class="diferencial-card fade-up">
+          <div class="diferencial-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="#C1612F" stroke-width="2"/>
+              <circle cx="12" cy="9" r="2.5" stroke="#C1612F" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <p class="diferencial-title">Médicos Especialistas</p>
+            <p class="diferencial-text">Equipa multidisciplinar com formação avançada em diversas áreas da medicina veterinária.</p>
+          </div>
+        </div>
+
+        <div class="diferencial-card fade-up">
+          <div class="diferencial-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <p class="diferencial-title">Exames no Local</p>
+            <p class="diferencial-text">Laboratório próprio para análises clínicas, ecografia, radiografia e muito mais — resultados rápidos.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       SOBRE A CLÍNICA
+  ============================== -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-inner">
+
+        <div class="sobre-img-wrap fade-up">
+          <div class="sobre-img">
+            <!-- Placeholder visual para a foto da equipa -->
+            <div class="sobre-img-placeholder">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="10" stroke="#C1612F" stroke-width="2"/>
+                <circle cx="44" cy="20" r="10" stroke="#C1612F" stroke-width="2"/>
+                <path d="M4 54c0-8.84 7.16-16 16-16s16 7.16 16 16" stroke="#C1612F" stroke-width="2" stroke-linecap="round"/>
+                <path d="M28 54c0-8.84 7.16-16 16-16s16 7.16 16 16" stroke="#C1612F" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span>Foto da Equipa<br><small>Substitua por /assets/images/team.jpg</small></span>
+            </div>
+          </div>
+          <div class="sobre-badge-float">
+            <span class="num">+15</span>
+            <span class="lbl">Anos de Excelência</span>
+          </div>
+        </div>
+
+        <div class="sobre-text fade-up">
+          <span class="section-label">Sobre a Clínica</span>
+          <h2 class="section-title">Uma clínica construída sobre amor e ciência.</h2>
+          <p class="section-sub">
+            A VitaPet nasceu da paixão por proporcionar cuidados veterinários de excelência num ambiente acolhedor, onde tutores e animais se sintam completamente seguros e em boas mãos.
+          </p>
+          <ul class="sobre-list">
+            <li class="sobre-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#C1612F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Instalações modernas e equipamentos de última geração
+            </li>
+            <li class="sobre-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#C1612F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Ambiente calmo, seguro e livre de stress para os animais
+            </li>
+            <li class="sobre-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#C1612F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Protocolos clínicos baseados nas mais recentes evidências científicas
+            </li>
+            <li class="sobre-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#C1612F" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              Acompanhamento pós-consulta e suporte aos tutores
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       SERVIÇOS
+  ============================== -->
+  <section id="servicos">
+    <div class="container">
+      <div class="servicos-header">
+        <span class="section-label">Os Nossos Serviços</span>
+        <h2 class="section-title">Tudo o que o seu animal precisa,<br>num só lugar.</h2>
+        <p class="section-sub">Oferecemos uma gama completa de cuidados veterinários especializados com tecnologia avançada e profissionais dedicados.</p>
+      </div>
+
+      <div class="servicos-grid">
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Clínica Geral</h3>
+          <p class="servico-desc">Consultas de rotina, diagnóstico e acompanhamento clínico completo para o bem-estar do seu animal.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Vacinação</h3>
+          <p class="servico-desc">Plano vacinal personalizado e atualizado com os mais recentes protocolos de proteção imunológica.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Cirurgia</h3>
+          <p class="servico-desc">Bloco operatório totalmente equipado para procedimentos cirúrgicos electivos e de emergência.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="3" stroke="#C1612F" stroke-width="2"/>
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="#C1612F" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Odontologia</h3>
+          <p class="servico-desc">Profilaxia dentária, extracções e tratamentos periodontais para uma saúde bucal perfeita.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="3" width="20" height="14" rx="2" stroke="#C1612F" stroke-width="2"/>
+              <path d="M8 21h8M12 17v4" stroke="#C1612F" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="12" cy="10" r="3" stroke="#C1612F" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Diagnóstico por Imagem</h3>
+          <p class="servico-desc">Ecografia, radiografia digital e análises laboratoriais com resultados rápidos e precisos.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="9 22 9 12 15 12 15 22" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Hotel & Internamento</h3>
+          <p class="servico-desc">Espaço confortável e supervisionado para internamento clínico ou estadias programadas.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Medicina Preventiva</h3>
+          <p class="servico-desc">Programas de desparasitação, rastreios anuais e planos de saúde preventiva personalizados.</p>
+        </div>
+
+        <div class="servico-card fade-up">
+          <div class="servico-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#C1612F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="10" r="3" stroke="#C1612F" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="servico-name">Consultas ao Domicílio</h3>
+          <p class="servico-desc">Para animais com mobilidade reduzida ou tutores que precisam de atendimento confortável em casa.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       DEPOIMENTOS
+  ============================== -->
+  <section id="depoimentos">
+    <div class="container">
+      <div class="depoimentos-header">
+        <span class="section-label">Depoimentos</span>
+        <h2 class="section-title">O que dizem os nossos tutores</h2>
+        <p class="section-sub">Mais de 4.200 famílias já confiaram os seus animais à VitaPet. Veja o que dizem sobre a experiência.</p>
+      </div>
+
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="depoimento-text">Trago o meu Golden Retriever à VitaPet há 5 anos. A equipa é excecional — atenciosa, profissional e genuinamente apaixonada pelo bem-estar dos animais. Não mudaria por nada!</p>
+            <div class="depoimento-author">
+              <div class="author-avatar">MF</div>
+              <div>
+                <p class="author-name">Maria Fonseca</p>
+                <p class="author-pet">Tutora do Simba 🐕</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="depoimento-text">A minha gata precisou de cirurgia de urgência às 2h da manhã. A VitaPet atendeu de imediato. Profissionalismo e humanidade em estado puro. Muito obrigado a toda a equipa!</p>
+            <div class="depoimento-author">
+              <div class="author-avatar">JP</div>
+              <div>
+                <p class="author-name">João Pinheiro</p>
+                <p class="author-pet">Tutor da Luna 🐈</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="depoimento-text">O espaço é lindo, limpo e os animais ficam visivelmente tranquilos. A Dra. Ana foi extraordinária com o meu coelho — explicou tudo com paciência e carinho. Recomendo imenso!</p>
+            <div class="depoimento-author">
+              <div class="author-avatar">SC</div>
+              <div>
+                <p class="author-name">Sofia Carvalho</p>
+                <p class="author-pet">Tutora do Biscuit 🐇</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="depoimento-text">Trago os meus dois Border Collies à VitaPet há anos. A qualidade dos exames e o acompanhamento são excelentes. Sinto que realmente conhecem os meus cães individualmente.</p>
+            <div class="depoimento-author">
+              <div class="author-avatar">RM</div>
+              <div>
+                <p class="author-name">Ricardo Mendes</p>
+                <p class="author-pet">Tutor do Thor & Freya 🐕🐕</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="depoimento-text">Atendimento impecável desde a recepção até à consulta. O meu gato estava aterrorizado e a Dr.ª Inês conseguiu acalmá-lo de forma incrível. Uma clínica diferente de todas as outras.</p>
+            <div class="depoimento-author">
+              <div class="author-avatar">AG</div>
+              <div>
+                <p class="author-name">Ana Guerreiro</p>
+                <p class="author-pet">Tutora do Mochi 🐈‍⬛</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevBtn" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <div class="carousel-dots" id="carouselDots"></div>
+        <button class="carousel-btn" id="nextBtn" aria-label="Próximo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================
+       CTA BANNER
+  ============================== -->
+  <section id="agendar">
+    <div style="background:linear-gradient(135deg,#C1612F 0%,#A8512A 100%);padding:5rem 0;text-align:center;">
+      <div class="container">
+        <p style="font-size:0.8rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:0.8rem;">Pronto para começar?</p>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;color:#fff;margin-bottom:0.9rem;line-height:1.2;">
+          Marque uma consulta hoje.<br>O seu animal merece o melhor.
+        </h2>
+        <p style="color:rgba(255,255,255,0.75);font-size:1.05rem;margin-bottom:2.2rem;">Contacte-nos por telefone, WhatsApp ou pelo formulário abaixo. Resposta garantida em menos de 1 hora.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;align-items:center;">
+          <a href="tel:+351210000000" class="btn-white">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#C1612F" stroke-width="2" style="width:18px;height:18px">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14z"/>
+            </svg>
+            +351 210 000 000
+          </a>
+          <a href="https://wa.me/351210000000" target="_blank" style="display:inline-flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.15);color:white;font-size:1rem;font-weight:700;padding:0.85rem 2rem;border-radius:8px;border:2px solid rgba(255,255,255,0.3);transition:all 0.25s;backdrop-filter:blur(4px);"
+            onmouseover="this.style.background='rgba(255,255,255,0.25)'"
+            onmouseout="this.style.background='rgba(255,255,255,0.15)'">
+            <svg viewBox="0 0 24 24" fill="white" style="width:18px;height:18px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.554 4.103 1.523 5.83L.057 23.938a.5.5 0 00.623.602l6.344-1.636A11.96 11.96 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.666-.52-5.183-1.427l-.371-.221-3.846.99 1.024-3.72-.241-.382A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       RODAPÉ
+  ============================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">
+              <svg viewBox="0 0 24 24" fill="white">
+                <path d="M8.35 3C6.5 3 5 4.5 5 6.35c0 1.85 1.5 3.35 3.35 3.35S11.7 8.2 11.7 6.35C11.7 4.5 10.2 3 8.35 3zm7.3 0c-1.85 0-3.35 1.5-3.35 3.35 0 1.85 1.5 3.35 3.35 3.35S19 8.2 19 6.35C19 4.5 17.5 3 15.65 3zM4.5 10.5C2.57 10.5 1 12.07 1 14s1.57 3.5 3.5 3.5S8 15.93 8 14s-1.57-3.5-3.5-3.5zm15 0c-1.93 0-3.5 1.57-3.5 3.5s1.57 3.5 3.5 3.5S23 15.93 23 14s-1.57-3.5-3.5-3.5zm-7.5 1c-3.31 0-6 2.69-6 6 0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2 0-3.31-2.69-6-6-6z"/>
+              </svg>
+            </div>
+            <span class="footer-logo-text">Vita<span>Pet</span></span>
+          </div>
+          <p>Cuidando dos seus animais com excelência, ciência e o carinho que merecem desde 2009.</p>
+          <div class="footer-socials">
+            <!-- Instagram -->
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162S8.597 18.163 12 18.163s6.162-2.759 6.162-6.162S15.403 5.838 12 5.838zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M22.676 0H1.324C.593 0 0 .593 0 1.324v21.352C0 23.408.593 24 1.324 24h11.494v-9.294H9.689v-3.621h3.129V8.41c0-3.099 1.894-4.785 4.659-4.785 1.325 0 2.464.097 2.796.141v3.24h-1.921c-1.5 0-1.792.721-1.792 1.771v2.311h3.584l-.465 3.63H16.56V24h6.115c.733 0 1.325-.592 1.325-1.324V1.324C24 .593 23.408 0 22.676 0"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links rápidos -->
+        <div>
+          <p class="footer-col-title">Links Rápidos</p>
+          <ul class="footer-links">
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#sobre">Sobre a Clínica</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#agendar">Agendar Consulta</a></li>
+          </ul>
+        </div>
+
+        <!-- Serviços -->
+        <div>
+          <p class="footer-col-title">Serviços</p>
+          <ul class="footer-links">
+            <li><a href="#servicos">Clínica Geral</a></li>
+            <li><a href="#servicos">Vacinação</a></li>
+            <li><a href="#servicos">Cirurgia</a></li>
+            <li><a href="#servicos">Odontologia</a></li>
+            <li><a href="#servicos">Diagnóstico por Imagem</a></li>
+            <li><a href="#servicos">Hotel & Internamento</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <p class="footer-col-title">Contacto</p>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div class="contact-item-text">
+              <p class="label">Morada</p>
+              <p class="value">Rua das Flores, 42<br>1000-001 Lisboa</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16z"/></svg>
+            </div>
+            <div class="contact-item-text">
+              <p class="label">Telefone</p>
+              <p class="value">+351 210 000 000</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-item-text">
+              <p class="label">E-mail</p>
+              <p class="value">geral@vitapet.pt</p>
+            </div>
+          </div>
+          <!-- Mapa incorporado -->
+          <div class="footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24074.82583994839!2d-9.14622!3d38.71667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19331a61e4f33b%3A0x400ebbde490dee8!2sLisboa!5e0!3m2!1spt!2spt!4v1680000000000"
+              title="Localização VitaPet"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 VitaPet Clínica Veterinária. Todos os direitos reservados.</p>
+        <div style="display:flex;gap:1.2rem;">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+          <a href="#">RGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============================
+       JAVASCRIPT
+  ============================== -->
+  <script>
+    // ── Navbar scroll effect ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // ── Scroll animations ──
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // ── Carousel ──
+    const track    = document.getElementById('carouselTrack');
+    const prevBtn  = document.getElementById('prevBtn');
+    const nextBtn  = document.getElementById('nextBtn');
+    const dotsWrap = document.getElementById('carouselDots');
+
+    const cards          = track.querySelectorAll('.depoimento-card');
+    let currentIndex     = 0;
+    let cardsVisible     = 3;
+    let autoPlayInterval = null;
+
+    function getCardsVisible() {
+      if (window.innerWidth < 600) return 1;
+      if (window.innerWidth < 900) return 2;
+      return 3;
+    }
+
+    function buildDots() {
+      dotsWrap.innerHTML = '';
+      cardsVisible = getCardsVisible();
+      const totalSlides = cards.length - cardsVisible + 1;
+      for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('button');
+        dot.classList.add('dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goTo(i));
+        dotsWrap.appendChild(dot);
+      }
+    }
+
+    function updateDots() {
+      dotsWrap.querySelectorAll('.dot').forEach((d, i) => {
+        d.classList.toggle('active', i === currentIndex);
+      });
+    }
+
+    function goTo(index) {
+      cardsVisible = getCardsVisible();
+      const max = cards.length - cardsVisible;
+      currentIndex = Math.max(0, Math.min(index, max));
+      const cardWidth = cards[0].offsetWidth + 24; // gap 1.5rem = 24px
+      track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+      updateDots();
+    }
+
+    prevBtn.addEventListener('click', () => {
+      goTo(currentIndex - 1);
+      resetAutoPlay();
+    });
+    nextBtn.addEventListener('click', () => {
+      goTo(currentIndex + 1);
+      resetAutoPlay();
+    });
+
+    function startAutoPlay() {
+      autoPlayInterval = setInterval(() => {
+        cardsVisible = getCardsVisible();
+        const max = cards.length - cardsVisible;
+        goTo(currentIndex >= max ? 0 : currentIndex + 1);
+      }, 4500);
+    }
+
+    function resetAutoPlay() {
+      clearInterval(autoPlayInterval);
+      startAutoPlay();
+    }
+
+    window.addEventListener('resize', () => {
+      buildDots();
+      goTo(0);
+    });
+
+    buildDots();
+    startAutoPlay();
+
+    // ── Hamburger menu ──
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      const open = navLinks.style.display === 'flex';
+      navLinks.style.display = open ? 'none' : 'flex';
+      navLinks.style.flexDirection = 'column';
+      navLinks.style.position = 'absolute';
+      navLinks.style.top = '70px';
+      navLinks.style.left = '0';
+      navLinks.style.right = '0';
+      navLinks.style.background = 'white';
+      navLinks.style.padding = '1rem 1.5rem 1.5rem';
+      navLinks.style.boxShadow = '0 8px 24px rgba(0,0,0,0.08)';
+      navLinks.style.zIndex = '999';
+    });
+
+    // ── Smooth scroll for anchor links ──
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (navLinks.style.display === 'flex' && navLinks.style.position === 'absolute') {
+            navLinks.style.display = 'none';
+          }
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
